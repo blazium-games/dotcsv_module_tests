@@ -1,0 +1,6 @@
+.godot/
+*.log
+.vs/
+.idea/
+tmp/
+user://
